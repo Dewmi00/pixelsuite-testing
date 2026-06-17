@@ -1,0 +1,20 @@
+{
+  "name": "pixelsuite-testing",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for PixelsSuite Crop Feature",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:crop-png": "npx playwright test tests/PW-007_PW-008_PW-009_crop_and_download.spec.js --grep 'PW-007'",
+    "test:crop-jpg": "npx playwright test tests/PW-007_PW-008_PW-009_crop_and_download.spec.js --grep 'PW-008'",
+    "test:crop-webp": "npx playwright test tests/PW-007_PW-008_PW-009_crop_and_download.spec.js --grep 'PW-009'",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  },
+  "author": "Prasadi Dewmini",
+  "license": "ISC"
+}
